@@ -1,0 +1,7 @@
+rsvp-cli/.gitignore
+# Ignore build directory
+build/
+
+# Ignore specific text files
+hugo_les_miserables_fantine.txt
+test_accents.txt
